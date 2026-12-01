@@ -203,7 +203,7 @@ onMounted(() => {
         :still="still[item.i]"
       >
         <footer v-if="!compact && item.i === n - 1" class="mo-foot">
-          <span>© 2025 Alexandru Muresan</span>
+          <span>© 2026 Alexandru Muresan</span>
         </footer>
       </ExperienceFrame>
     </div>

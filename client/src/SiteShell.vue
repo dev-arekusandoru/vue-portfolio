@@ -98,7 +98,7 @@ const reload = () => location.reload()
           <p class="page-status" role="status">Loading…</p>
         </template>
       </Suspense>
-      <footer class="foot"><span>© 2025 Alexandru Muresan</span></footer>
+      <footer class="foot"><span>© 2026 Alexandru Muresan</span></footer>
     </div>
     <ProjectModalHost />
   </div>

@@ -219,7 +219,7 @@ html[data-route=experience] .foot{display:none}
       <section class="sec flush" aria-label="All experience"><div data-xp="full"></div></section>
     </div>
 
-    <footer class="foot"><span>© 2025 Alexandru Muresan</span><span id="src"></span></footer>
+    <footer class="foot"><span>© 2026 Alexandru Muresan</span><span id="src"></span></footer>
   </div>
 </div>
 
@@ -267,7 +267,7 @@ const mounts = []
 function renderExperience() {
   mounts.splice(0).forEach((fn) => { try { fn?.() } catch (e) { console.error(e) } })
   xvStyle.textContent = experience.css + emanator.css
-  const foot = `<footer class="mo-foot"><span>© 2025 Alexandru Muresan</span><span>${srcText}</span></footer>`
+  const foot = `<footer class="mo-foot"><span>© 2026 Alexandru Muresan</span><span>${srcText}</span></footer>`
   document.querySelectorAll('[data-xp]').forEach((el) => {
     const compact = el.dataset.xp === 'compact'
     el.replaceChildren()
