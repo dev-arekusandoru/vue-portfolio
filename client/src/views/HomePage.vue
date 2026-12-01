@@ -5,7 +5,7 @@ import ProjectPlate from '@/components/ProjectPlate.vue'
 import { loadPortfolio } from '@/lib/data'
 
 const data = await loadPortfolio()
-const recent = data.projects.slice(0, 3)
+const recent = [...data.projects].sort((a, b) => +b.featured - +a.featured).slice(0, 3)
 const current = data.currentEmployers()
 </script>
 

@@ -37,6 +37,8 @@ const blank = () => ({
   start_date: '',
   end_date: '',
   current: false,
+  featured: false,
+  hidden: false,
   stack: [] as string[],
   highlights: [] as string[],
 })
@@ -63,6 +65,8 @@ function pick(r: RecordModel | null) {
       start_date: dateIn(r.start_date),
       end_date: dateIn(r.end_date),
       current: !!r.current,
+      featured: !!r.featured,
+      hidden: !!r.hidden,
     }),
     stack: r ? list(r.stack) : [],
     highlights: r ? list(r.highlights) : [],
@@ -88,6 +92,8 @@ async function submit() {
   fd.append('start_date', dateOut(draft.start_date))
   fd.append('end_date', dateOut(draft.end_date))
   fd.append('current', String(draft.current))
+  fd.append('featured', String(draft.featured))
+  fd.append('hidden', String(draft.hidden))
   fd.append('stack', JSON.stringify(clean(draft.stack)))
   fd.append('highlights', JSON.stringify(clean(draft.highlights)))
   if (coverFile.value) fd.append('cover', coverFile.value)
@@ -183,6 +189,14 @@ const toggle = (arr: string[], v: string) =>
           ><span>End</span><input v-model="draft.end_date" type="date" :disabled="draft.current"
         /></label>
         <label class="adm-check"><input v-model="draft.current" type="checkbox" /> Ongoing</label>
+      </div>
+      <div class="adm-row">
+        <label class="adm-check"
+          ><input v-model="draft.featured" type="checkbox" /> Featured (first on home)</label
+        >
+        <label class="adm-check"
+          ><input v-model="draft.hidden" type="checkbox" /> Hidden (not shown on the site)</label
+        >
       </div>
       <div class="adm-row">
         <label class="adm-field"

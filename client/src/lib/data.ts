@@ -115,6 +115,7 @@ export interface Project {
   start: Date
   end: Date | null
   current: boolean
+  featured: boolean
   stack: string[]
   headline: string
   highlights: string[]
@@ -201,6 +202,7 @@ function build(
         start: D(p.start_date),
         end: p.end_date ? D(p.end_date) : null,
         current: !!p.current,
+        featured: !!p.featured,
         stack,
         headline: p.headline || firstSentence(hl0[0] || ''),
         highlights: same ? hl0.slice(1) : hl0,

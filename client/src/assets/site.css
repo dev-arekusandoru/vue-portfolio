@@ -336,6 +336,12 @@ button {
 html[data-route='experience'] {
   scroll-snap-type: y mandatory;
 }
+/* narrow layout: free scrolling (mandatory snap traps the reader when a frame is taller than the screen or the index is below) */
+@media (max-width: 899px) {
+  html[data-route='experience'] {
+    scroll-snap-type: none;
+  }
+}
 /* experience page: the header floats over the first frame instead of taking its own row */
 html[data-route='experience'] #hero {
   position: absolute;

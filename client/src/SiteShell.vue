@@ -2,7 +2,7 @@
 import { nextTick, onBeforeUnmount, onErrorCaptured, ref } from 'vue'
 import { START_LOCATION, useRouter } from 'vue-router'
 import ProjectModalHost from '@/components/ProjectModalHost.vue'
-import SiteBoot from '@/components/SiteBoot.vue'
+// import SiteBoot from '@/components/SiteBoot.vue'  (boot sequence disabled)
 import SiteHero from '@/components/SiteHero.vue'
 import { holdEntry, playEntry } from '@/lib/entry'
 import { page, type Page } from '@/lib/page'
@@ -84,7 +84,6 @@ const reload = () => location.reload()
 <template>
   <div id="site" class="site">
     <div class="grain" aria-hidden="true"></div>
-    <SiteBoot />
     <SiteHero :page="page" />
     <div class="wrap">
       <div v-if="error" class="page-error" role="alert">
