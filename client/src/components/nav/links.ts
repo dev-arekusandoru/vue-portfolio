@@ -9,4 +9,4 @@ export const links: Route[] = [
   { to: '/projects', page: 'projects', label: 'Projects', idx: '02' },
 ]
 
-export const resume = { href: '/Muresan_Alexandru_Resume_2025.pdf', label: 'Resume', idx: '03' }
+export const resume = { href: '/Muresan_Alexandru_Resume_Oct_2026.pdf', label: 'Resume', idx: '03' }
